@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8">
+  <title>示例文章：把网页转成 Markdown</title>
+  <style>.x{color:red}</style>
+  <script>console.log("should not appear")</script>
+</head>
+<body>
+  <header>站点导航栏 不应出现</header>
+  <nav><a href="/home">首页</a> | <a href="/about">关于</a></nav>
+  <main>
+    <article>
+      <h1>示例文章</h1>
+      <p>这是<strong>第一段</strong>，包含一个<a href="/docs/guide">相对链接</a>和<code>inline_code()</code>。</p>
+      <h2>步骤</h2>
+      <ul>
+        <li>第一步：打开页面</li>
+        <li>第二步：提取正文</li>
+      </ul>
+      <ol>
+        <li>有序一</li>
+        <li>有序二</li>
+      </ol>
+      <blockquote>引用一句话。</blockquote>
+      <pre><code>def hello():
+    return "in order to stay raw"</code></pre>
+      <table>
+        <tr><th>名称</th><th>说明</th></tr>
+        <tr><td>web_to_llm</td><td>网页转 Markdown</td></tr>
+      </table>
+      <p><img src="https://example.com/a.png" alt="示例图"></p>
+    </article>
+  </main>
+  <aside>侧边栏广告</aside>
+  <footer>版权所有 © 2026</footer>
+</body>
+</html>
